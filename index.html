@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Park | Terminal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="card">
+        <header>
+            <i class="fas fa-parking logo-icon"></i>
+            <h1>Smart Park</h1>
+            <p>Selecione seu tempo de permanência</p>
+        </header>
+
+        <main>
+            <div class="price-table">
+                <div class="chip">R$ 1,00 ➔ 30min</div>
+                <div class="chip">R$ 1,75 ➔ 60min</div>
+                <div class="chip">R$ 3,00 ➔ 120min</div>
+            </div>
+
+            <div class="input-wrapper">
+                <label for="valorInput">Valor a inserir</label>
+                <div class="input-field">
+                    <span class="prefix">R$</span>
+                    <input type="number" id="valorInput" step="0.01" placeholder="0,00" autofocus>
+                </div>
+            </div>
+
+            <button id="btnConfirmar" class="btn-main">
+                <span>Confirmar Pagamento</span>
+                <i class="fas fa-arrow-right"></i>
+            </button>
+        </main>
+
+        <div id="resultado" class="resultado hidden">
+            </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
